@@ -3,109 +3,152 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kama Pro Studio — 2K Visual Artbooks &amp; ComfyUI Studio Packs</title>
-  <meta name="description" content="Curated 2K visual artbooks, 35mm analog film aesthetics &amp; open-source ComfyUI studio packs.">
+  <title>Kama Pro Studio — 2K Visual Artbooks &amp; Exhibition Gallery</title>
+  <meta name="description" content="Curated 2K visual artbooks, 35mm analog film aesthetics, and open-source ComfyUI studio packs.">
   <link rel="alternate" type="application/rss+xml" title="Kama Pro Studio RSS" href="https://kama0630-cmyk.github.io/rss.xml">
   <meta name="p:domain_verify" content="612300c4da68689ff8e32a848284aef7"/>
-  <style>
-    :root { color-scheme: dark; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #0d1016; color: #e8edf5; }
-    .wrap { max-width: 1140px; margin: 0 auto; padding: 36px 20px 64px; }
-    header { text-align: center; margin-bottom: 36px; }
-    h1 { margin: 0 0 10px; font-size: 32px; letter-spacing: -0.02em; }
-    .sub { color: #9fb0c7; margin: 0 auto 20px; max-width: 640px; font-size: 15px; }
-    .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-    .pill { display: inline-block; padding: 9px 16px; border-radius: 999px; background: #18202c; border: 1px solid #2a374b; color: #dbe6f7; text-decoration: none; font-size: 13px; font-weight: 600; }
-    .pill-accent { background: #ff5e5b; border-color: #ff5e5b; color: #fff; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
-    .card { display: block; background: #151b24; border: 1px solid #263142; border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; transition: transform .15s ease; }
-    .card:hover { transform: translateY(-3px); border-color: #415572; }
-    .card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: #090c11; }
-    .meta { padding: 14px 16px; }
-    .meta h2 { margin: 0 0 6px; font-size: 15px; line-height: 1.35; color: #fff; }
-    .meta span { font-size: 12px; color: #8ab4f8; }
-  </style>
+  <link rel="stylesheet" href="assets/gallery.css">
 </head>
-<body>
-  <div class="wrap">
-    <header>
-      <h1>Kama Pro Studio</h1>
-      <p class="sub">Curated 2K visual artbooks, analog film aesthetics, and 1-click open-source ComfyUI studio packs.</p>
-      <div class="links">
-        <a class="pill pill-accent" href="https://ko-fi.com/kamaprostudio" target="_blank" rel="noopener">Free 2K Artbooks on Ko-fi ($0+)</a>
-        <a class="pill" href="https://github.com/kama0630-cmyk" target="_blank" rel="noopener">GitHub</a>
-        <a class="pill" href="https://registry.comfy.org/publishers/kama0630" target="_blank" rel="noopener">Comfy Registry</a>
-        <a class="pill" href="https://x.com/kamaprostudio" target="_blank" rel="noopener">X</a>
-        <a class="pill" href="https://www.instagram.com/kama0630e/" target="_blank" rel="noopener">Instagram</a>
-        <a class="pill" href="https://kama0630-cmyk.github.io/rss.xml">RSS Feed</a>
+<body class="theme-lobby">
+  <nav class="lobby-nav">
+    <div class="nav-inner">
+      <a class="brand-mark" href="index.html">
+        <span class="brand-title">Kama Pro Studio</span>
+        <span class="brand-tag">Archive</span>
+      </a>
+      <div class="nav-links">
+        <a href="#collections">Collections</a>
+        <a href="#packs">ComfyUI Packs</a>
+        <span class="nav-sep"></span>
+        <a href="https://www.instagram.com/kama0630e/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://x.com/kamaprostudio" target="_blank" rel="noopener">X</a>
+        <a href="https://github.com/kama0630-cmyk" target="_blank" rel="noopener">GitHub</a>
       </div>
-    </header>
-    <main class="grid">
-      <a class="card" href="posts/vol04-seoul-time-capsule-1987-1998-04.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol04-seoul-time-capsule-1987-1998/sns_04_ig.jpg" alt="Seoul Time Capsule 1987-1998 (Vol. 04) (4/4)" loading="lazy">
-        <div class="meta"><h2>Seoul Time Capsule 1987-1998 (Vol. 04) (4/4)</h2><span>View &amp; Download Free ($0+)</span></div>
+    </div>
+  </nav>
+
+  <div class="lobby-wrap">
+    <section class="hero">
+      <div>
+        <p class="hero-kicker">Featured Exhibition &middot; Vol. 04</p>
+        <h1>Seoul Time Capsule<br>1987&ndash;1998</h1>
+        <p class="hero-desc">Quiet 35mm analog moments from late-twentieth-century Seoul. Browse every framed plate directly in the studio exhibition room and save individual high-resolution plates in one click, with no sign-up required.</p>
+        <div class="hero-actions">
+          <a class="btn-lobby-primary" href="vol04.html">Enter Exhibition &rarr;</a>
+          <a class="btn-lobby-ghost" href="#collections">Browse All 4 Volumes</a>
+        </div>
+      </div>
+      <a class="hero-frame-wrap" href="vol04.html">
+        <div class="museum-frame"><div class="museum-mat"><div class="frame-viewport">
+          <div class="frame-shield"></div>
+          <img src="gallery/vol04/preview/11_cut_08_2k.jpg" alt="Seoul Time Capsule 1987-1998" draggable="false">
+        </div></div></div>
+        <div class="hero-caption"><span>Winter Night 1993 &mdash; Mint Phone Booth</span><span>14 Plates</span></div>
       </a>
-      <a class="card" href="posts/vol04-seoul-time-capsule-1987-1998-03.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol04-seoul-time-capsule-1987-1998/sns_03_ig.jpg" alt="Seoul Time Capsule 1987-1998 (Vol. 04) (3/4)" loading="lazy">
-        <div class="meta"><h2>Seoul Time Capsule 1987-1998 (Vol. 04) (3/4)</h2><span>View &amp; Download Free ($0+)</span></div>
+    </section>
+
+    <section id="collections">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Curated Exhibitions</p>
+          <h2 class="section-title">Artbook Collections</h2>
+        </div>
+        <p class="section-note">Select a room to view framed plates, read PDFs, or save original high-resolution files.</p>
+      </div>
+      <div class="collections-grid">
+      <a class="collection-card" href="vol04.html">
+        <div class="museum-frame"><div class="museum-mat"><div class="frame-viewport">
+          <div class="frame-shield"></div>
+          <img src="gallery/vol04/preview/11_cut_08_2k.jpg" alt="Seoul Time Capsule 1987–1998" loading="lazy" draggable="false">
+        </div></div></div>
+        <div class="collection-meta">
+          <div class="collection-vol">VOL. 04 &middot; 14 PLATES</div>
+          <h3>Seoul Time Capsule 1987–1998</h3>
+          <p>Fourteen quiet analog frames from late-twentieth-century Seoul, restored in 35mm film grain and warm nocturnal light.</p>
+          <span class="collection-enter">Enter Exhibition &rarr;</span>
+        </div>
       </a>
-      <a class="card" href="posts/vol04-seoul-time-capsule-1987-1998-02.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol04-seoul-time-capsule-1987-1998/sns_02_ig.jpg" alt="Seoul Time Capsule 1987-1998 (Vol. 04) (2/4)" loading="lazy">
-        <div class="meta"><h2>Seoul Time Capsule 1987-1998 (Vol. 04) (2/4)</h2><span>View &amp; Download Free ($0+)</span></div>
+      <a class="collection-card" href="vol03.html">
+        <div class="museum-frame"><div class="museum-mat"><div class="frame-viewport">
+          <div class="frame-shield"></div>
+          <img src="gallery/vol03/preview/01_00_cover_2k.jpg" alt="2027 Analog Seasons" loading="lazy" draggable="false">
+        </div></div></div>
+        <div class="collection-meta">
+          <div class="collection-vol">VOL. 03 &middot; 13 PLATES</div>
+          <h3>2027 Analog Seasons</h3>
+          <p>Thirteen fantasy story plates across cover and twelve calendar months, unified under one 35mm analog film tone.</p>
+          <span class="collection-enter">Enter Exhibition &rarr;</span>
+        </div>
       </a>
-      <a class="card" href="posts/vol04-seoul-time-capsule-1987-1998-01.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol04-seoul-time-capsule-1987-1998/sns_01_ig.jpg" alt="Seoul Time Capsule 1987-1998 (Vol. 04) (1/4)" loading="lazy">
-        <div class="meta"><h2>Seoul Time Capsule 1987-1998 (Vol. 04) (1/4)</h2><span>View &amp; Download Free ($0+)</span></div>
+      <a class="collection-card" href="vol02.html">
+        <div class="museum-frame"><div class="museum-mat"><div class="frame-viewport">
+          <div class="frame-shield"></div>
+          <img src="gallery/vol02/preview/05_m05_otaru_canal_snowfall_2k.jpg" alt="Faded 1989 Hokkaido" loading="lazy" draggable="false">
+        </div></div></div>
+        <div class="collection-meta">
+          <div class="collection-vol">VOL. 02 &middot; 21 PLATES</div>
+          <h3>Faded 1989 Hokkaido</h3>
+          <p>Twenty-one winter vignettes across quiet rural stations, lantern-lit canals, and northern coastal snowstorms.</p>
+          <span class="collection-enter">Enter Exhibition &rarr;</span>
+        </div>
       </a>
-      <a class="card" href="posts/vol03-2027-fantasy-story-calendar-04.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol03-2027-fantasy-story-calendar/sns_04_ig.jpg" alt="2027 Analog Seasons (Vol. 03) (4/4)" loading="lazy">
-        <div class="meta"><h2>2027 Analog Seasons (Vol. 03) (4/4)</h2><span>View &amp; Download Free ($0+)</span></div>
+      <a class="collection-card" href="vol01.html">
+        <div class="museum-frame"><div class="museum-mat"><div class="frame-viewport">
+          <div class="frame-shield"></div>
+          <img src="gallery/vol01/preview/01_01_krea2_moonlit_glasshouse_fox_2k.jpg" alt="Visual Anthology Vol. 01" loading="lazy" draggable="false">
+        </div></div></div>
+        <div class="collection-meta">
+          <div class="collection-vol">VOL. 01 &middot; 15 PLATES</div>
+          <h3>Visual Anthology Vol. 01</h3>
+          <p>Fifteen foundational light, architecture, and seasonal portrait studies that launched the studio archive.</p>
+          <span class="collection-enter">Enter Exhibition &rarr;</span>
+        </div>
       </a>
-      <a class="card" href="posts/vol03-2027-fantasy-story-calendar-03.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol03-2027-fantasy-story-calendar/sns_03_ig.jpg" alt="2027 Analog Seasons (Vol. 03) (3/4)" loading="lazy">
-        <div class="meta"><h2>2027 Analog Seasons (Vol. 03) (3/4)</h2><span>View &amp; Download Free ($0+)</span></div>
+      </div>
+    </section>
+
+    <section id="packs" class="packs-band">
+      <div class="section-head" style="padding-top: 0;">
+        <div>
+          <p class="section-kicker">Open-Source Tooling</p>
+          <h2 class="section-title">ComfyUI Studio Packs</h2>
+        </div>
+        <a class="section-note" href="https://registry.comfy.org/publishers/kama0630" target="_blank" rel="noopener">Comfy Registry &rarr;</a>
+      </div>
+      <div class="packs-grid">
+      <a class="pack-item" href="https://github.com/kama0630-cmyk/ComfyUI-Krea2-Studio-Pack" target="_blank" rel="noopener">
+        <h4>Krea2 Studio Pack</h4>
+        <p>Character consistency &amp; precision comparison suite</p>
+        <span class="pack-link">GitHub Repository &rarr;</span>
       </a>
-      <a class="card" href="posts/vol03-2027-fantasy-story-calendar-02.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol03-2027-fantasy-story-calendar/sns_02_ig.jpg" alt="2027 Analog Seasons (Vol. 03) (2/4)" loading="lazy">
-        <div class="meta"><h2>2027 Analog Seasons (Vol. 03) (2/4)</h2><span>View &amp; Download Free ($0+)</span></div>
+      <a class="pack-item" href="https://github.com/kama0630-cmyk/ComfyUI-FLUX2-Pro-Studio" target="_blank" rel="noopener">
+        <h4>FLUX.2 Klein Pro Studio</h4>
+        <p>Balanced multi-reference &amp; natural scene synthesis</p>
+        <span class="pack-link">GitHub Repository &rarr;</span>
       </a>
-      <a class="card" href="posts/vol03-2027-fantasy-story-calendar-01.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol03-2027-fantasy-story-calendar/sns_01_ig.jpg" alt="2027 Analog Seasons (Vol. 03) (1/4)" loading="lazy">
-        <div class="meta"><h2>2027 Analog Seasons (Vol. 03) (1/4)</h2><span>View &amp; Download Free ($0+)</span></div>
+      <a class="pack-item" href="https://github.com/kama0630-cmyk/ComfyUI-Z-Image-Pro-Studio" target="_blank" rel="noopener">
+        <h4>Z-Image Pro Studio</h4>
+        <p>High-speed editorial illustration &amp; ideation cockpit</p>
+        <span class="pack-link">GitHub Repository &rarr;</span>
       </a>
-      <a class="card" href="posts/vol02-04-snowy-railway.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol02_hokkaido/M13_Snowy_Railway_Crossing_2K_ig.jpg" alt="Snowy Railway Crossing — Faded 1989 Hokkaido Vol. 02" loading="lazy">
-        <div class="meta"><h2>Snowy Railway Crossing — Faded 1989 Hokkaido Vol. 02</h2><span>View &amp; Download Free ($0+)</span></div>
+      <a class="pack-item" href="https://github.com/kama0630-cmyk/ComfyUI-Wan22-5B-Video-Studio" target="_blank" rel="noopener">
+        <h4>Wan 2.2 5B Video Studio</h4>
+        <p>Open-weight local image-to-video &amp; 48fps motion pipeline</p>
+        <span class="pack-link">GitHub Repository &rarr;</span>
       </a>
-      <a class="card" href="posts/vol02-03-onsen-lanterns.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol02_hokkaido/M09_Onsen_Bridge_Lanterns_2K_ig.jpg" alt="Onsen Bridge Lanterns — Faded 1989 Hokkaido Vol. 02" loading="lazy">
-        <div class="meta"><h2>Onsen Bridge Lanterns — Faded 1989 Hokkaido Vol. 02</h2><span>View &amp; Download Free ($0+)</span></div>
+      <a class="pack-item" href="https://github.com/kama0630-cmyk/ComfyUI-SDXL-Pro-Studio" target="_blank" rel="noopener">
+        <h4>SDXL Pro Studio</h4>
+        <p>Refined SDXL photographic &amp; stylized production pack</p>
+        <span class="pack-link">GitHub Repository &rarr;</span>
       </a>
-      <a class="card" href="posts/vol02-02-otaru-canal.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol02_hokkaido/M05_Otaru_Canal_Snowfall_2K_ig.jpg" alt="Otaru Canal Snowfall — Faded 1989 Hokkaido Vol. 02" loading="lazy">
-        <div class="meta"><h2>Otaru Canal Snowfall — Faded 1989 Hokkaido Vol. 02</h2><span>View &amp; Download Free ($0+)</span></div>
-      </a>
-      <a class="card" href="posts/vol02-01-rural-station.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol02_hokkaido/M01_Rural_Station_Twilight_2K_ig.jpg" alt="Rural Station at Twilight — Faded 1989 Hokkaido Vol. 02" loading="lazy">
-        <div class="meta"><h2>Rural Station at Twilight — Faded 1989 Hokkaido Vol. 02</h2><span>View &amp; Download Free ($0+)</span></div>
-      </a>
-      <a class="card" href="posts/vol01-04-cherry-blossom.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol01_showcase/hero_1_cute_spring_2k_ig.jpg" alt="Cherry Blossom Breeze — 2K Visual Artbook Vol. 01" loading="lazy">
-        <div class="meta"><h2>Cherry Blossom Breeze — 2K Visual Artbook Vol. 01</h2><span>View &amp; Download Free ($0+)</span></div>
-      </a>
-      <a class="card" href="posts/vol01-03-alpine-morning.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol01_showcase/hero_2_grand_nature_2k_ig.jpg" alt="Alpine Valley Morning — 2K Visual Artbook Vol. 01" loading="lazy">
-        <div class="meta"><h2>Alpine Valley Morning — 2K Visual Artbook Vol. 01</h2><span>View &amp; Download Free ($0+)</span></div>
-      </a>
-      <a class="card" href="posts/vol01-02-spring-bookshop.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol01_showcase/hero_1_spring_bookshop_2k_ig.jpg" alt="Spring Bookshop Window — 2K Visual Artbook Vol. 01" loading="lazy">
-        <div class="meta"><h2>Spring Bookshop Window — 2K Visual Artbook Vol. 01</h2><span>View &amp; Download Free ($0+)</span></div>
-      </a>
-      <a class="card" href="posts/vol01-01-moonlit-fox.html">
-        <img src="https://raw.githubusercontent.com/kama0630-cmyk/kama-social-media/main/vol01_showcase/hero_1_moonlit_glasshouse_fox_2k_ig.jpg" alt="Moonlit Conservatory Fox — 2K Visual Artbook Vol. 01" loading="lazy">
-        <div class="meta"><h2>Moonlit Conservatory Fox — 2K Visual Artbook Vol. 01</h2><span>View &amp; Download Free ($0+)</span></div>
-      </a>
-    </main>
+      </div>
+    </section>
   </div>
+
+  <footer class="studio-footer">
+    <p>Your small support means the world to this studio.<br>
+    If you enjoyed the gallery, consider buying us a coffee on
+    <a class="footer-kofi" href="https://ko-fi.com/kamaprostudio" target="_blank" rel="noopener">Ko-fi</a>.</p>
+  </footer>
 </body>
 </html>
